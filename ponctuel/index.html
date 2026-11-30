@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GarminbyM · Publications de Claude (chat)</title>
+<style>
+  :root { --bg:#0c0d10; --card:#16181d; --line:#2a2d35; --txt:#eceef2; --dim:#9aa0ab; --acc:#ffb432; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--txt); font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif; }
+  header { padding:28px 20px 8px; max-width:1100px; margin:0 auto; }
+  h1 { margin:0 0 4px; font-size:24px; }
+  header p { margin:0; color:var(--dim); }
+  .tabs { max-width:1100px; margin:16px auto 0; padding:0 20px; display:flex; gap:8px; }
+  .tabs button { background:var(--card); color:var(--txt); border:1px solid var(--line); padding:8px 14px; border-radius:8px; cursor:pointer; }
+  .tabs button.on { border-color:var(--acc); color:var(--acc); }
+  main { max-width:1100px; margin:0 auto; padding:16px 20px 60px; display:grid; grid-template-columns:repeat(auto-fill,minmax(320px,1fr)); gap:18px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; overflow:hidden; display:flex; flex-direction:column; }
+  .media { background:#000; aspect-ratio:9/16; width:100%; display:block; object-fit:contain; }
+  .body { padding:14px; display:flex; flex-direction:column; gap:10px; }
+  .top { display:flex; justify-content:space-between; align-items:baseline; gap:8px; }
+  .name { font-weight:700; font-size:17px; }
+  .date { color:var(--dim); font-size:13px; white-space:nowrap; }
+  .status { font-size:13px; padding:3px 8px; border-radius:6px; align-self:flex-start; }
+  .live { background:#173a24; color:#7be3a0; }
+  .gone { background:#3d1a1a; color:#ff9a9a; }
+  .story { background:#1d2a40; color:#9cc3ff; }
+  .btns { display:flex; flex-wrap:wrap; gap:6px; }
+  .btns a, .btns button { font:inherit; font-size:13px; text-decoration:none; color:var(--txt); background:#22252d; border:1px solid var(--line); padding:6px 10px; border-radius:7px; cursor:pointer; }
+  .btns a:hover, .btns button:hover { border-color:var(--acc); }
+  label { font-size:12px; color:var(--dim); text-transform:uppercase; letter-spacing:.06em; }
+  textarea { width:100%; min-height:150px; background:#0f1014; color:var(--txt); border:1px solid var(--line); border-radius:8px; padding:8px; font:13px/1.45 ui-monospace,Menlo,monospace; resize:vertical; }
+  .comment { min-height:44px; }
+  .note { color:var(--dim); font-size:13px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>GarminbyM · Publications de Claude (chat)</h1>
+  <p>Chaque reel et chaque story que je publie sur @garminbym. Pour chaque reel : la version avec musique, une version muette (pour ajouter un son tendance dans Instagram), la légende et le premier commentaire, prêts à copier.</p>
+</header>
+<div class="tabs">
+  <button class="on" data-f="all">Tout</button>
+  <button data-f="reel">Reels</button>
+  <button data-f="story">Stories</button>
+</div>
+<main id="list"></main>
+<script>
+// Liste tenue à jour par Claude (chat) à chaque publication. Plus récent en haut.
+const ITEMS = [
+  { type:"reel", name:"Basketball Team Tracker", date:"30 nov. 2026", file:"basketball-tracker.mp4",
+    status:"gone", statusText:"Effacé par Pablo le 30 nov. (musique pas assez entraînante) · à republier",
+    link:"",
+    caption:"88-79, third quarter. Your watch knew first.\n\nBasketball Team Tracker is a Garmin watch face that follows your team live: score, quarter and clock right under the time, standings below, and the next game when there's no game. Pick your team and the face wears its colours. When they take the lead, fireworks.\n\nUnofficial, not affiliated with any league or team.\n\nFree trial on the Connect IQ Store. Link in bio.\n\n#garmin #garminwatchface #garminfenix #basketball #connectiq",
+    comment:"Which city are you wearing on your wrist? 🏀" },
+  { type:"reel", name:"Poker: All In", date:"29 nov. 2026", file:"poker-all-in.mp4",
+    status:"live", link:"https://www.instagram.com/reel/DgVuJo0s518/",
+    caption:"What time is it? Dealer's call.\n\nPoker: All In is a Garmin watch face where the time is two playing cards, a new hand every minute. The days of the week sit around the dial like players at the table, and today gets the light. Steps, heart rate, battery and weather come dealt face up. Pick your felt: green, blue or red.\n\nFree trial on the Connect IQ Store. Link in bio.\n\n#garmin #garminwatchface #garminfenix #poker #connectiq",
+    comment:"Be honest: what's the hand you still think about? 🃏" },
+  { type:"story", name:"Miss Chiang · Saturday", date:"28 nov. 2026", file:"../stories/miss-chiang-saturday-story.jpg",
+    note:"Relais du reel Miss Chiang de Claude Code." },
+  { type:"reel", name:"Gold vs Bitcoin", date:"27 nov. 2026", file:"goldvsbitcoin.mp4",
+    status:"live", link:"https://www.instagram.com/reel/DgQWcIvIT2B/",
+    caption:"Gold or Bitcoin? Your watch doesn't have to pick a side.\n\nGold vs Bitcoin is a Garmin watch face that puts both prices on your wrist, each with its daily change, right under the time. Dollars or euros. Fenix, Forerunner, Venu and more.\n\nDemo values in the video. Not financial advice.\n\n$3.49 CAD on the Connect IQ Store. Link in bio.\n\n#garmin #garminwatchface #garminfenix #bitcoin #gold",
+    comment:"Team gold 🥇 or team Bitcoin ₿? No wrong answers, only strong opinions." },
+  { type:"story", name:"Football · Thanksgiving", date:"26 nov. 2026", file:"../stories/football-gameday-story.jpg",
+    note:"Relais du reel Football de Claude Code." },
+  { type:"reel", name:"Agentic", date:"25 nov. 2026", file:"agentic.mp4",
+    status:"live", link:"https://www.instagram.com/reel/DgLeC8lhtUO/",
+    caption:"Your watch is an AI agent.\n\nAgentic is a Garmin watch face that lives a day like an AI agent. Its context window fills as a spiral of text from midnight to 23:59: 0% at 00:02, a third by 8 AM, 97% at 23:30. At midnight: /clear, new session.\n\nSounds familiar?\n\n$10.75 CAD on the Connect IQ Store. Link in bio.\n\n#garmin #garminwatchface #connectiq #ai #aiagents",
+    comment:"Honest question: where is your own context window at by 23:30? 🤖" },
+  { type:"reel", name:"BitcoinLive", date:"25 nov. 2026", file:"bitcoinlive.mp4",
+    status:"live", link:"https://www.instagram.com/reel/DgLc3ZAhZMN/",
+    caption:"Bitcoin, right under the time.\n\nBitcoinLive is a Garmin watch face that shows the Bitcoin price and its daily change next to your steps, heart rate and weather. Green when it's up, red when it's down. Dollars or euros, four colours.\n\nDemo values in the video. Not financial advice.\n\n$3.49 CAD on the Connect IQ Store. Link in bio.\n\n#garmin #garminwatchface #connectiq #bitcoin #btc",
+    comment:"Dollars or euros on your wrist? 💵💶" },
+  { type:"story", name:"Agentic", date:"25 nov. 2026", file:"../stories/agentic-story.jpg", note:"" },
+  { type:"story", name:"Simone · lancement", date:"24 nov. 2026", file:"../stories/simone-launch-story.jpg", note:"" },
+  { type:"story", name:"The Sober", date:"24 nov. 2026", file:"../stories/the-sober-story.jpg", note:"" },
+];
+
+const list = document.getElementById('list');
+function copyBtn(text, label) {
+  const b = document.createElement('button'); b.textContent = label;
+  b.onclick = async () => {
+    try { await navigator.clipboard.writeText(text); b.textContent = 'Copié ✓'; }
+    catch (e) { b.textContent = 'Sélectionne et copie à la main'; }
+    setTimeout(() => b.textContent = label, 1600);
+  };
+  return b;
+}
+function link(href, text, dl) {
+  const a = document.createElement('a'); a.href = href; a.textContent = text;
+  if (dl) a.setAttribute('download', ''); else a.target = '_blank';
+  return a;
+}
+function render(filter) {
+  list.innerHTML = '';
+  ITEMS.filter(it => filter === 'all' || it.type === filter).forEach(it => {
+    const c = document.createElement('div'); c.className = 'card';
+    let m;
+    if (it.type === 'reel') { m = document.createElement('video'); m.src = it.file; m.controls = true; m.preload = 'metadata'; m.playsInline = true; }
+    else { m = document.createElement('img'); m.src = it.file; m.alt = it.name; m.loading = 'lazy'; }
+    m.className = 'media'; c.appendChild(m);
+    const b = document.createElement('div'); b.className = 'body';
+    const top = document.createElement('div'); top.className = 'top';
+    top.innerHTML = '<span class="name"></span><span class="date"></span>';
+    top.children[0].textContent = it.name; top.children[1].textContent = it.date + ' · ' + (it.type === 'reel' ? 'Reel' : 'Story');
+    b.appendChild(top);
+    const st = document.createElement('span');
+    if (it.type === 'reel') { st.className = 'status ' + it.status; st.textContent = it.status === 'live' ? 'En ligne' : it.statusText; }
+    else { st.className = 'status story'; st.textContent = 'Story (24 h)'; }
+    b.appendChild(st);
+    const btns = document.createElement('div'); btns.className = 'btns';
+    if (it.type === 'reel') {
+      btns.appendChild(link(it.file, '⬇ Avec musique', true));
+      btns.appendChild(link('muet/' + it.file, '⬇ Muet', true));
+      if (it.link) btns.appendChild(link(it.link, 'Voir sur Instagram', false));
+    } else {
+      btns.appendChild(link(it.file, '⬇ Image', true));
+    }
+    b.appendChild(btns);
+    if (it.type === 'reel') {
+      const l1 = document.createElement('label'); l1.textContent = 'Légende'; b.appendChild(l1);
+      const t1 = document.createElement('textarea'); t1.readOnly = true; t1.value = it.caption; b.appendChild(t1);
+      const r1 = document.createElement('div'); r1.className = 'btns'; r1.appendChild(copyBtn(it.caption, 'Copier la légende')); b.appendChild(r1);
+      const l2 = document.createElement('label'); l2.textContent = 'Premier commentaire'; b.appendChild(l2);
+      const t2 = document.createElement('textarea'); t2.readOnly = true; t2.className = 'comment'; t2.value = it.comment; b.appendChild(t2);
+      const r2 = document.createElement('div'); r2.className = 'btns'; r2.appendChild(copyBtn(it.comment, 'Copier le commentaire')); b.appendChild(r2);
+    } else if (it.note) {
+      const n = document.createElement('div'); n.className = 'note'; n.textContent = it.note; b.appendChild(n);
+    }
+    c.appendChild(b); list.appendChild(c);
+  });
+}
+document.querySelectorAll('.tabs button').forEach(btn => btn.onclick = () => {
+  document.querySelectorAll('.tabs button').forEach(x => x.classList.remove('on'));
+  btn.classList.add('on'); render(btn.dataset.f);
+});
+render('all');
+</script>
+</body>
+</html>

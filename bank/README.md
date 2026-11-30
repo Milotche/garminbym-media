@@ -4,6 +4,8 @@
 Adresse publique des fichiers : https://milotche.github.io/garminbym-media/<chemin>
 
 ## Organisation depuis le 25 nov. 2026 (prévaut sur tout le reste de ce fichier)
+
+- 30 nov. 2026, demande de Pablo : tout ce que Claude (chat) publie doit aussi être sur la page https://milotche.github.io/garminbym-media/ponctuel/ (fichier ponctuel/index.html, tableau ITEMS), avec la vidéo avec musique, une version muette dans ponctuel/muet/, la légende et le premier commentaire. Ajouter chaque nouvelle publication en haut de la liste. Le 30 nov., Pablo a effacé le reel Basketball (musique pas assez entraînante) pour le republier lui-même ; il peut couper le son dans l'appli.
 Consigne de Pablo du 25 nov. 2026 :
 - Les reels et carrousels planifiés sont publiés par Claude Code (PC de Pablo), qui a repris cette banque dans son planning. Claude (chat) ne publie plus aucun reel de la banque et n'a plus aucun rappel programmé.
 - Rôle de Claude (chat) : du ponctuel seulement. Stories et réactions à une actualité du jour (record, match, fête), sans demander, au plus une par jour. Pas de reel ni de carrousel planifié.
