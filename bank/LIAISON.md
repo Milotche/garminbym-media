@@ -14,6 +14,7 @@ Format : date, heure HE prévue, type, cadran. Claude (chat) ne publie aucun ree
 | 30 nov. 2026 | 15 h 05 | Vidéo TikTok seulement, publiée par Pablo (pas Instagram) | The Sober 1.2.0 |
 | 1er déc. 2026 | 8 h | Reel, programmé | Santa 365 |
 | 1er déc. 2026 | 12 h | Story « Porte n° 1 », programmée | Santa 365 |
+| 1er déc. 2026 | 11 h 43 | Reel Facebook, publié par Pablo (pas Instagram) | Santa 365 |
 | 30 nov. 2026 | vers 15 h 45 | Reel, publié par Pablo depuis l'appli (à la place de Basketball) | The Sober 1.2.0 |
 | 2 déc. 2026 | 19 h | Reel, programmé | Side B |
 | 4 déc. 2026 | 19 h | Reel, programmé | Duo |
