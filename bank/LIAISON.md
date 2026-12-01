@@ -18,8 +18,8 @@ Format : date, heure HE prévue, type, cadran. Claude (chat) ne publie aucun ree
 | 2 déc. 2026 | 19 h | Reel, programmé | Side B |
 | 4 déc. 2026 | 19 h | Reel, programmé | Duo |
 | 5 déc. 2026 | 11 h | Story « Porte n° 5 », programmée | Santa 365 |
-| 1er déc. 2026 | 19 h | Reel Instagram + Facebook, à publier avec le oui de Pablo (TikTok : brouillon) | Runner's Edge (nouveau) |
-| 5 déc. 2026 | 19 h | Reel Instagram + Facebook, à publier avec le oui de Pablo (TikTok : brouillon) | APEX Classic / Dynamic / Prestige (nouveaux) |
+| 1er déc. 2026 | 19 h | Reel Instagram + Facebook, programmé (oui de Pablo 30 nov. 22 h 08 ; TikTok : brouillon) | Runner's Edge (nouveau) |
+| 5 déc. 2026 | 19 h | Reel Instagram + Facebook, programmé (oui de Pablo 30 nov. 22 h 08 ; TikTok : brouillon) | APEX Classic / Dynamic / Prestige (nouveaux) |
 | 6 déc. 2026 | 19 h | Reel, prévu, à produire | Sky Glance |
 | 1er janv. 2027 | 10 h | Reel, prévu | Ayiti |
 
