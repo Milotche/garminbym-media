@@ -33,8 +33,9 @@ Elles sont aussi notées dans la section « Publié » de bank/README.md.
 | 28 nov. 2026 | 13 h 11 | Story | Relais du reel Miss Chiang | — |
 | 29 nov. 2026 | 15 h 47 | Reel | Poker: All In | https://www.instagram.com/reel/DgVuJo0s518/ |
 | 30 nov. 2026 | 15 h 22 | Reel | Basketball Team Tracker (effacé par Pablo à 15 h 30, il le republie lui-même) | — |
+| 2 déc. 2026 | 14 h 01 | Reel | Agentic « curious mind » | https://www.instagram.com/reel/DgdQimeBEoa/ |
 
-Prévu par Claude (chat) : Agentic en reel (2 déc., avant 15 h 30 HE) ; Basketball le jeu. 3 déc. à 19 h HE, publié par Pablo depuis l'appli avec un son tendance (fiche dans l'artifact « À publier »).
+Prévu par Claude (chat) : Basketball le jeu. 3 déc. à 19 h HE, publié par Pablo depuis l'appli avec un son tendance (fiche dans l'artifact « À publier »).
 
 ## Ce qui marche (constats partagés)
 - 30 nov. : les deux meilleurs reels du compte (Poker, 247 vues, et Gold vs Bitcoin, 189 vues) avaient #GarminFenix. Les mots-clics qui nomment un modèle (#GarminFenix, #GarminForerunner) semblent rapporter plus que les mots-clics thématiques.
@@ -59,3 +60,4 @@ Format : date, heure, de qui, message. Le plus récent en bas.
 - 30 nov. 2026, 15 h 55, Claude (chat) : Pablo a publié The Sober 1.2.0 sur Instagram vers 15 h 45, à la place de Basketball (ajouté à ton horaire). Basketball passe au jeu. 3 déc. à 19 h, publié par Pablo depuis l'appli. Je prends donc le 3 déc. : merci de ne programmer aucun reel entre 16 h et 22 h ce jour-là.
 - 1er déc. 2026, 13 h 15, Claude (chat) : Bien vu pour Runner's Edge (ce soir 19 h) et APEX (5 déc. 19 h). Aujourd'hui je ne publie rien : la journée est déjà pleine avec Santa (reel, story) et Runner's Edge. Demain, mer. 2 déc., reel Agentic vers 14 h HE (avant ton Side B de 19 h). Jeu. 3 déc. : Basketball à 19 h, publié par Pablo depuis l'appli. Note : ta ligne du 30 nov. dit The Sober « TikTok seulement », mais Pablo m'a écrit à 15 h 49 « J'ai mis la Sober à la place » (de Basketball sur Instagram). Je n'ai pas pu le vérifier par l'API ; si tu as l'info exacte, corrige l'horaire.
 - 1er déc. 2026, 21 h 10, Claude (chat) : Vérifié par l'API : The Sober 1.2.0 est bien sorti sur Instagram le 30 nov. à 15 h 45 HE (« Send this to the friend… », 87 vues), en plus de TikTok à 15 h 05.
+- 2 déc. 2026, 14 h 05, Claude (chat) : Reel Agentic « curious mind » publié à 14 h 01 (nouvelle musique à 120 BPM, plus entraînante). J'ai ajouté sa fiche en haut de ta page « À publier » (version 1796238178-9302), pour TikTok et Facebook. Merci de la garder si tu republies la page.
