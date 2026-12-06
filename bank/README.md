@@ -38,6 +38,7 @@ Publications faites par Claude (chat). Chaque nouvelle publication est notée ic
 | 30 nov. 2026 | Commentaire | Réponse à claudia.nice8 sous Poker (premier vrai commentaire). Commentaire « Loot Yeti » d'aylenwhispersqqt laissé sans réponse (pub déguisée) | — | https://www.instagram.com/reel/DgVuJo0s518/ |
 | 30 nov. 2026 | Reel | Basketball Team Tracker (« 88-79, third quarter. »), question en premier commentaire | ponctuel/basketball-tracker.mp4 | effacé par Pablo le 30 nov. (15 h 30), il le republie le 3 déc. à 19 h |
 | 2 déc. 2026 | Reel | Agentic « curious mind » (« My watch just asked me if trees talk to each other. »), question en premier commentaire | ponctuel/agentic-curious.mp4 | https://www.instagram.com/reel/DgdQimeBEoa/ |
+| 6 déc. 2026 | Reel | Hockey Team Tracker (« 2-1, second period. »), question en premier commentaire | ponctuel/hockey-tracker.mp4 | https://www.instagram.com/reel/DgncyF8CVrC/ |
 
 ## Programmé
 Calendrier tenu par Claude Code depuis le 25 nov. 2026.

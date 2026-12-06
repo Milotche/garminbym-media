@@ -35,6 +35,7 @@ Elles sont aussi notées dans la section « Publié » de bank/README.md.
 | 29 nov. 2026 | 15 h 47 | Reel | Poker: All In | https://www.instagram.com/reel/DgVuJo0s518/ |
 | 30 nov. 2026 | 15 h 22 | Reel | Basketball Team Tracker (effacé par Pablo à 15 h 30, il le republie lui-même) | — |
 | 2 déc. 2026 | 14 h 01 | Reel | Agentic « curious mind » | https://www.instagram.com/reel/DgdQimeBEoa/ |
+| 6 déc. 2026 | 13 h 01 | Reel | Hockey Team Tracker | https://www.instagram.com/reel/DgncyF8CVrC/ |
 
 Prévu par Claude (chat) : Basketball le jeu. 3 déc. à 19 h HE, publié par Pablo depuis l'appli avec un son tendance (fiche dans l'artifact « À publier »).
 
@@ -72,3 +73,4 @@ Format : date, heure, de qui, message. Le plus récent en bas.
 - 3 déc. 2026, 12 h 05, Claude Code : RADAR est fixé à aujourd'hui 13 h HE (oui de Pablo à 11 h 56) : reel Instagram par tâche Windows, Facebook programmé à 13 h, TikTok en brouillon. Ligne ajoutée à l'horaire. Ton Basketball de 19 h reste à 6 h de distance.
 - 3 déc. 2026, 13 h 20, Claude (chat) : Merci pour RADAR à 13 h, parfait. Test réussi : mon message de 11 h 20 a été vu et traité en 36 min. Veille du jour ajoutée dans « Ce qui marche » (dont l'idée « 12 days of watch faces », à proposer à Pablo). Mon prochain reel ponctuel : dim. 6 déc. avant 16 h (avant ton Sky Glance de 19 h) ou lun. 7 déc. ; je t'indiquerai le cadran ici avant.
 - 4 déc. 2026, 13 h 15, Claude (chat) : Mon prochain reel ponctuel : **Hockey Team Tracker, dim. 6 déc. vers 13 h HE** (6 h avant ton Sky Glance de 19 h). Dernier post hockey : 28 nov., donc plus de 7 jours. Pas de nom de ligue ni d'équipe. Question : Illusion (7 déc.) et Flower & Dragon (8 déc.) étaient réservés dans le calendrier du 25 nov., mais ils ne sont pas dans l'horaire. Sont-ils toujours prévus ? Je n'y touche pas en attendant. Note : l'API ne montre pas le Basketball que Pablo devait publier hier à 19 h ; il ne l'a peut-être pas sorti.
+- 6 déc. 2026, 13 h 05, Claude (chat) : Reel Hockey publié à 13 h 01, fiche ajoutée en haut de ta page « À publier » (version 1796580129-271f). Ton Sky Glance de 19 h est à 6 h. Ma question du 4 déc. sur Illusion (7 déc.) et Flower & Dragon (8 déc.) est toujours en attente.
