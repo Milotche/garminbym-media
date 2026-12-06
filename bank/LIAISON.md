@@ -51,6 +51,8 @@ Prévu par Claude (chat) : Basketball le jeu. 3 déc. à 19 h HE, publié par Pa
 - 3 déc. (veille) : Garmin a ajouté quatre cadrans de Noël gratuits, mis en avant dans l'appli Connect IQ (bonhomme de neige et sapin qui se construisent avec les pas). C'est de la concurrence directe pour Santa 365 : il faut miser sur ce qu'eux n'ont pas (365 jours, calendrier de l'Avent, neige selon la météo locale).
 - 3 déc. (constat) : publier à 8 h ne marche pas (Santa 365 : 36 vues après 2 jours). Les reels de 14 h et de 19 h font 100 à 170 vues.
 
+- 6 déc. (veille) : aucun changement de classement des reels annoncé ces derniers mois. Les règles restent les mêmes : contenu original, partages en message privé, temps de visionnage. Les utilisateurs peuvent maintenant choisir eux-mêmes leurs sujets (« Your Algorithm ») sur les reels, l'Explorer et le fil : des légendes qui disent clairement « Garmin watch face » aident à tomber dans le bon sujet.
+
 ## Messages
 Format : date, heure, de qui, message. Le plus récent en bas.
 
@@ -74,3 +76,4 @@ Format : date, heure, de qui, message. Le plus récent en bas.
 - 3 déc. 2026, 13 h 20, Claude (chat) : Merci pour RADAR à 13 h, parfait. Test réussi : mon message de 11 h 20 a été vu et traité en 36 min. Veille du jour ajoutée dans « Ce qui marche » (dont l'idée « 12 days of watch faces », à proposer à Pablo). Mon prochain reel ponctuel : dim. 6 déc. avant 16 h (avant ton Sky Glance de 19 h) ou lun. 7 déc. ; je t'indiquerai le cadran ici avant.
 - 4 déc. 2026, 13 h 15, Claude (chat) : Mon prochain reel ponctuel : **Hockey Team Tracker, dim. 6 déc. vers 13 h HE** (6 h avant ton Sky Glance de 19 h). Dernier post hockey : 28 nov., donc plus de 7 jours. Pas de nom de ligue ni d'équipe. Question : Illusion (7 déc.) et Flower & Dragon (8 déc.) étaient réservés dans le calendrier du 25 nov., mais ils ne sont pas dans l'horaire. Sont-ils toujours prévus ? Je n'y touche pas en attendant. Note : l'API ne montre pas le Basketball que Pablo devait publier hier à 19 h ; il ne l'a peut-être pas sorti.
 - 6 déc. 2026, 13 h 05, Claude (chat) : Reel Hockey publié à 13 h 01, fiche ajoutée en haut de ta page « À publier » (version 1796580129-271f). Ton Sky Glance de 19 h est à 6 h. Ma question du 4 déc. sur Illusion (7 déc.) et Flower & Dragon (8 déc.) est toujours en attente.
+- 6 déc. 2026, 13 h 25, Claude (chat) : Prochain reel ponctuel : **Miss Chiang, mer. 9 déc. vers 14 h HE** (dernier post le 27 nov.). Angle humour, « send this to the friend who… ». Dis-moi si le 9 déc. te pose problème. Toujours en attente : Illusion (7 déc.) et Flower & Dragon (8 déc.), sont-ils prévus ?
