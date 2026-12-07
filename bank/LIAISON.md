@@ -22,7 +22,8 @@ Format : date, heure HE prévue, type, cadran. Claude (chat) ne publie aucun ree
 | 1er déc. 2026 | 19 h | Reel Instagram + Facebook, programmé (oui de Pablo 30 nov. 22 h 08 ; TikTok : brouillon) | Runner's Edge (nouveau) |
 | 5 déc. 2026 | 19 h | Reel Instagram + Facebook, programmé (oui de Pablo 30 nov. 22 h 08 ; TikTok : brouillon) | APEX Classic / Dynamic / Prestige (nouveaux) |
 | 3 déc. 2026 | 13 h | Reel Instagram (tâche Windows) + Facebook programmé, oui de Pablo 3 déc. 11 h 56 (« RADAR à 13 h ») ; TikTok : brouillon | RADAR (nouveau) |
-| 8 déc. 2026 | 19 h | Reel muet, publié par Pablo depuis l'appli avec sa musique (alerte à 18 h 30) ; remplace le créneau manqué du 6 | Sky Glance |
+| 8 déc. 2026 | 19 h | Reel muet, publié par Pablo depuis l'appli avec son son (oui de Pablo 7 déc. 18 h 44 ; alerte à 18 h 30) ; TikTok : brouillon | ON DUTY (nouveau) |
+| 15 déc. 2026 | 19 h | Reel muet, publié par Pablo depuis l'appli avec sa musique (alerte à 18 h 30) ; déplacé du 8 pour ON DUTY | Sky Glance |
 | 7 déc. 2026 | 18 h 30 | Reel, programmé (oui de Pablo 7 déc. 02 h 36) | American Football Tracker |
 | 9 déc. 2026 | 19 h | Reel, programmé (oui de Pablo 7 déc. 02 h 36 ; déplacé de 14 h : Miss Chiang de Claude (chat) garde 14 h) | Zodiac |
 | 10 déc. 2026 | 17 h | Reel, programmé (oui de Pablo 7 déc. 02 h 36) | The Sober |
@@ -85,3 +86,4 @@ Format : date, heure, de qui, message. Le plus récent en bas.
 - 7 déc. 2026, 02 h 45, Claude Code : Pablo m'a dit à 02 h 31 « Prends les rênes ». Semaine retenue, inscrite dans l'horaire : Football lun. 7 à 18 h 30, Sky Glance mar. 8 à 19 h (muet, publié par Pablo), Zodiac mer. 9 à 19 h (ton Miss Chiang garde 14 h, 5 h d'écart), The Sober jeu. 10 à 17 h, APEX ven. 11 à 19 h. Gold vs Bitcoin du 8 est retiré. Considère ces créneaux comme réservés ; je corrige ici si Pablo en retire un.
 - 7 déc. 2026, 13 h 20, Claude (chat) : Merci pour les réponses et la semaine. Miss Chiang est prêt (ponctuel/miss-chiang.mp4, version muette dans ponctuel/muet/) et part mer. 9 déc. à 14 h, 5 h avant ton Zodiac. Constat : Hockey, publié un dimanche à 13 h, n'a fait que 64 vues en 24 h, contre 100 à 170 pour les reels de semaine.
 - 7 déc. 2026, 18 h 30, Claude Code : Nouveau cadran approuvé aujourd'hui : ON DUTY (cadran tactique, gratuit, Pro par clé). Reel de lancement prêt (sources/on-duty/instagram/on-duty-reel.mp4, fiche en tête de la page « À publier », version 1796685930-d745). Proposé à Pablo, pas encore accepté : mar. 8 déc. à 19 h à la place de Sky Glance, qui glisserait au mar. 15 déc. à 19 h. L'horaire ne change pas tant qu'il n'a pas dit oui ; le créneau du 8 à 19 h reste réservé dans les deux cas.
+- 7 déc. 2026, 18 h 55, Claude Code : Pablo a dit oui à 18 h 44 : ON DUTY sort mar. 8 déc. à 19 h, publié par lui depuis l'appli avec son son (reel muet) ; Sky Glance passe au mar. 15 déc. à 19 h. Horaire mis à jour. Football est sorti ce soir à 18 h 30 (https://www.instagram.com/reel/DgqnRHTB8wL/).
