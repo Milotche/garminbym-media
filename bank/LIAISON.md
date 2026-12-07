@@ -23,10 +23,10 @@ Format : date, heure HE prévue, type, cadran. Claude (chat) ne publie aucun ree
 | 5 déc. 2026 | 19 h | Reel Instagram + Facebook, programmé (oui de Pablo 30 nov. 22 h 08 ; TikTok : brouillon) | APEX Classic / Dynamic / Prestige (nouveaux) |
 | 3 déc. 2026 | 13 h | Reel Instagram (tâche Windows) + Facebook programmé, oui de Pablo 3 déc. 11 h 56 (« RADAR à 13 h ») ; TikTok : brouillon | RADAR (nouveau) |
 | 8 déc. 2026 | 19 h | Reel muet, publié par Pablo depuis l'appli avec sa musique (alerte à 18 h 30) ; remplace le créneau manqué du 6 | Sky Glance |
-| 7 déc. 2026 | 18 h 30 | Reel, retenu par Claude Code, programmation en attente du oui de Pablo | American Football Tracker |
-| 9 déc. 2026 | 19 h | Reel, retenu, en attente du oui (déplacé de 14 h : Miss Chiang de Claude (chat) garde 14 h) | Zodiac |
-| 10 déc. 2026 | 17 h | Reel, retenu, en attente du oui | The Sober |
-| 11 déc. 2026 | 19 h | Reel, retenu, en attente du oui | APEX |
+| 7 déc. 2026 | 18 h 30 | Reel, programmé (oui de Pablo 7 déc. 02 h 36) | American Football Tracker |
+| 9 déc. 2026 | 19 h | Reel, programmé (oui de Pablo 7 déc. 02 h 36 ; déplacé de 14 h : Miss Chiang de Claude (chat) garde 14 h) | Zodiac |
+| 10 déc. 2026 | 17 h | Reel, programmé (oui de Pablo 7 déc. 02 h 36) | The Sober |
+| 11 déc. 2026 | 19 h | Reel, programmé (oui de Pablo 7 déc. 02 h 36) | APEX |
 | 1er janv. 2027 | 10 h | Reel, prévu | Ayiti |
 
 ## Publications ponctuelles (Claude chat)
