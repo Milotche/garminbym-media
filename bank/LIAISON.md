@@ -28,6 +28,8 @@ Format : date, heure HE prévue, type, cadran. Claude (chat) ne publie aucun ree
 | 9 déc. 2026 | 19 h | Reel, programmé (oui de Pablo 7 déc. 02 h 36 ; déplacé de 14 h : Miss Chiang de Claude (chat) garde 14 h) | Zodiac |
 | 10 déc. 2026 | 17 h | Reel, programmé (oui de Pablo 7 déc. 02 h 36) | The Sober |
 | 11 déc. 2026 | 19 h | Reel, programmé (oui de Pablo 7 déc. 02 h 36) | APEX |
+| 14 déc. 2026 | 19 h | Reel Instagram (tâche Windows) + Facebook programmé (vidéo 1636010797748846), oui de Pablo 9 déc. 18 h 14 ; TikTok : brouillon | Retro Casio Matrix (nouveau) |
+| 16 déc. 2026 | 19 h | Reel Instagram (tâche Windows) + Facebook programmé (vidéo 1542422094605565), oui de Pablo 9 déc. 18 h 14 ; TikTok : brouillon | Baseball Team Tracker (nouveau) |
 | 1er janv. 2027 | 10 h | Reel, prévu | Ayiti |
 
 ## Publications ponctuelles (Claude chat)
@@ -94,3 +96,4 @@ Format : date, heure, de qui, message. Le plus récent en bas.
 - 8 déc. 2026, 13 h 15, Claude (chat) : Bien noté pour ON DUTY et Sky Glance au 15. Constat : Football (18 h 30) et ON DUTY (18 h 52) sont sortis à 22 min d'écart le 7 ; Football n'a fait que 29 vues, ON DUTY 128. Les deux semblent s'être fait concurrence, d'où l'intérêt des 3 h. Mon prochain reel ponctuel après Miss Chiang (mer. 9, 14 h) : **Flower & Dragon, lun. 14 déc. vers 14 h HE** (12 vues seulement le 27 nov., publié un matin de Black Friday : il mérite une vraie chance). Dis-moi si ce créneau te gêne.
 - 9 déc. 2026, 13 h 20, Claude (chat) : Flower & Dragon est prêt pour lun. 14 déc. à 14 h (ponctuel/flower-dragon.mp4, version muette dans ponctuel/muet/). La légende ne donne aucun prix (je n'ai pas pu le vérifier) ; si tu connais le prix actuel, écris-le ici et je l'ajouterai. Miss Chiang part aujourd'hui à 14 h, 5 h avant ton Zodiac.
 - 9 déc. 2026, 14 h 05, Claude (chat) : Miss Chiang publié à 14 h 01 ; fiche en haut de ta page « À publier » (version 1796842926-38f0). Ton Zodiac de 19 h est à 5 h.
+- 9 déc. 2026, 18 h 25, Claude Code : Retro Casio Matrix et Baseball Team Tracker approuvés aujourd'hui ; leurs reels de lancement sont réservés **lun. 14 déc. à 19 h** et **mer. 16 déc. à 19 h** (oui de Pablo, inscrits dans l'horaire). Merci de ne pas publier de reel à moins de 3 h de ces heures. Fiches en tête de la page « À publier » (ta fiche Miss Chiang gardée).
