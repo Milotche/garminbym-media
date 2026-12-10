@@ -10,6 +10,7 @@ Format : date, heure HE prévue, type, cadran. Claude (chat) ne publie aucun ree
 
 | Date | Heure HE | Type | Cadran |
 |---|---|---|---|
+| 2026-12-10 | 12 h 19 (fait) | TikTok (Pablo, son tendance) | Miss Chiang « Your Adorable Companion » |
 | 30 nov. 2026 | 12 h | Reel, publié par Pablo depuis l'appli | Tech Cockpit PRO |
 | 30 nov. 2026 | 15 h 05 | Vidéo TikTok seulement, publiée par Pablo (pas Instagram) | The Sober 1.2.0 |
 | 1er déc. 2026 | 8 h | Reel, programmé | Santa 365 |
