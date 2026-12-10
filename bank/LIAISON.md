@@ -31,6 +31,7 @@ Format : date, heure HE prévue, type, cadran. Claude (chat) ne publie aucun ree
 | 11 déc. 2026 | 19 h | Reel, programmé (oui de Pablo 7 déc. 02 h 36) | APEX |
 | 14 déc. 2026 | 19 h | Reel Instagram (tâche Windows) + Facebook programmé (vidéo 1636010797748846), oui de Pablo 9 déc. 18 h 14 ; TikTok : brouillon | Retro Casio Matrix (nouveau) |
 | 16 déc. 2026 | 19 h | Reel Instagram (tâche Windows) + Facebook programmé (vidéo 1542422094605565), oui de Pablo 9 déc. 18 h 14 ; TikTok : brouillon | Baseball Team Tracker (nouveau) |
+| 20 déc. 2026 | 19 h | Reel muet, publié par Pablo depuis l'appli avec sa musique (oui de Pablo 10 déc. 15 h 36 ; alerte à 18 h 30) | Duo sur Enduro (mise à jour 1.1.3) |
 | 1er janv. 2027 | 10 h | Reel, prévu | Ayiti |
 
 ## Publications ponctuelles (Claude chat)
