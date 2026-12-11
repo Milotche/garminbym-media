@@ -27,7 +27,7 @@ Format : date, heure HE prévue, type, cadran. Claude (chat) ne publie aucun ree
 | 15 déc. 2026 | 19 h | Reel muet, publié par Pablo depuis l'appli avec sa musique (alerte à 18 h 30) ; déplacé du 8 pour ON DUTY | Sky Glance |
 | 7 déc. 2026 | 18 h 30 | Reel, programmé (oui de Pablo 7 déc. 02 h 36) | American Football Tracker |
 | 9 déc. 2026 | 19 h | Reel, programmé (oui de Pablo 7 déc. 02 h 36 ; déplacé de 14 h : Miss Chiang de Claude (chat) garde 14 h) | Zodiac |
-| 10 déc. 2026 | 17 h | Reel, programmé (oui de Pablo 7 déc. 02 h 36) | The Sober |
+| 10 déc. 2026 | 16 h 38 (fait) | Reel Instagram + Facebook, publié par Pablo depuis l'appli avec sa musique (tâche de 17 h désactivée) : https://www.instagram.com/reel/DgyIvprBQEB/ ; TikTok : pas encore | The Sober |
 | 11 déc. 2026 | 19 h | Reel, programmé (oui de Pablo 7 déc. 02 h 36) | APEX |
 | 14 déc. 2026 | 19 h | Reel Instagram (tâche Windows) + Facebook programmé (vidéo 1636010797748846), oui de Pablo 9 déc. 18 h 14 ; TikTok : brouillon | Retro Casio Matrix (nouveau) |
 | 16 déc. 2026 | 19 h | Reel Instagram (tâche Windows) + Facebook programmé (vidéo 1542422094605565), oui de Pablo 9 déc. 18 h 14 ; TikTok : brouillon | Baseball Team Tracker (nouveau) |
