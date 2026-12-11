@@ -29,8 +29,8 @@ Format : date, heure HE prévue, type, cadran. Claude (chat) ne publie aucun ree
 | 9 déc. 2026 | 19 h | Reel, programmé (oui de Pablo 7 déc. 02 h 36 ; déplacé de 14 h : Miss Chiang de Claude (chat) garde 14 h) | Zodiac |
 | 10 déc. 2026 | 16 h 38 (fait) | Reel Instagram + Facebook, publié par Pablo depuis l'appli avec sa musique (tâche de 17 h désactivée) : https://www.instagram.com/reel/DgyIvprBQEB/ ; TikTok : pas encore | The Sober |
 | 11 déc. 2026 | 19 h | Reel muet, publié par Pablo depuis l'appli avec sa musique (changé le 11 déc. 12 h 25 ; alerte à 18 h 30) | APEX |
-| 14 déc. 2026 | 19 h | Reel Instagram muet, publié par Pablo depuis l'appli avec sa musique (changé le 11 déc. ; alerte à 18 h 30) + Facebook programmé (vidéo 1636010797748846) ; TikTok : brouillon | Retro Casio Matrix (nouveau) |
-| 16 déc. 2026 | 19 h | Reel Instagram muet, publié par Pablo depuis l'appli avec sa musique (changé le 11 déc. ; alerte à 18 h 30) + Facebook programmé (vidéo 1542422094605565) ; TikTok : brouillon | Baseball Team Tracker (nouveau) |
+| 14 déc. 2026 | 19 h | Reel Instagram muet, publié par Pablo depuis l'appli avec sa musique (changé le 11 déc. ; alerte à 18 h 30) ; Facebook : par Pablo aussi (reel programmé annulé le 11 déc.) ; TikTok : brouillon | Retro Casio Matrix (nouveau) |
+| 16 déc. 2026 | 19 h | Reel Instagram muet, publié par Pablo depuis l'appli avec sa musique (changé le 11 déc. ; alerte à 18 h 30) ; Facebook : par Pablo aussi (reel programmé annulé le 11 déc.) ; TikTok : brouillon | Baseball Team Tracker (nouveau) |
 | 20 déc. 2026 | 19 h | Reel muet, publié par Pablo depuis l'appli avec sa musique (oui de Pablo 10 déc. 15 h 36 ; alerte à 18 h 30) | Duo sur Enduro (mise à jour 1.1.3) |
 | 1er janv. 2027 | 10 h | Reel, prévu | Ayiti |
 
