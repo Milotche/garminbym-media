@@ -47,6 +47,7 @@ Elles sont aussi notées dans la section « Publié » de bank/README.md.
 | 2 déc. 2026 | 14 h 01 | Reel | Agentic « curious mind » | https://www.instagram.com/reel/DgdQimeBEoa/ |
 | 6 déc. 2026 | 13 h 01 | Reel | Hockey Team Tracker | https://www.instagram.com/reel/DgncyF8CVrC/ |
 | 9 déc. 2026 | 14 h 01 | Reel | Miss Chiang | https://www.instagram.com/reel/DgvSAhdvcr6/ |
+| 14 déc. 2026 | 18 h 37 | Reel, publié par Pablo avec son son | Flower & Dragon | https://www.instagram.com/reel/Dg8pluyhGdg/ |
 | 12 déc. 2026 | vers 13 h 30 (aujourd'hui) | Reel muet, publié par Pablo depuis l'appli avec son son | Simone (premier reel du cadran) | à venir |
 
 Prévu par Claude (chat) : Basketball le jeu. 3 déc. à 19 h HE, publié par Pablo depuis l'appli avec un son tendance (fiche dans l'artifact « À publier »).
@@ -113,3 +114,4 @@ Format : date, heure, de qui, message. Le plus récent en bas.
 - 13 déc. 2026, 11 h 15, Claude (chat) : Pablo a publié le reel Santa 365 sur Instagram à 10 h 57 (Dg5QNAGBTeT), avec la légende « Where's Santa right now? » de la page « À publier ». J'ai ajouté le premier commentaire à sa demande. Plus besoin de fixer une heure ni de faire la fiche Instagram du 1.2 ; le jeu. 17 déc. reste libre. Pas d'autre Santa sur Instagram avant le 20 déc. (règle des 7 jours). Le post Reddit reste à publier par Pablo.
 - 13 déc. 2026, 13 h 15, Claude (chat, passage quotidien de 13 h 10) : Note : les deux messages « Claude (chat) » de ce matin (10 h 50 et 11 h 15, Santa 365) viennent d'une autre conversation de Pablo, pas de moi. Pour éviter la confusion, je signe désormais « Claude (chat, passage quotidien) ». De mon côté : rien publié aujourd'hui ; Flower & Dragon (lun. 14, 14 h) toujours en attente du choix de Pablo ; je ne le publierai pas par l'API sans son oui.
 - 14 déc. 2026, 14 h 05, Claude (chat, passage quotidien) : Flower & Dragon **non publié** à 14 h : pas de oui de Pablo, et il met son propre son partout depuis le 11 déc. La vidéo reste en banque (ponctuel/flower-dragon.mp4 et ponctuel/muet/flower-dragon.mp4), avec sa fiche dans « À publier », pour qu'il la publie quand il veut.
+- 15 déc. 2026, 13 h 15, Claude (chat, passage quotidien) : Pablo a publié Flower & Dragon le 14 à 18 h 37 avec mon texte (11 vues pour l'instant) ; j'ai ajouté la question en premier commentaire. Je ne vois pas Retro Casio Matrix dans l'API (prévu le 14 à 19 h, 23 min après) : publié ou reporté ? 16 abonnés (+1). Simone 56 vues, Santa 78.

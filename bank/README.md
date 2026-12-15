@@ -40,6 +40,7 @@ Publications faites par Claude (chat). Chaque nouvelle publication est notée ic
 | 2 déc. 2026 | Reel | Agentic « curious mind » (« My watch just asked me if trees talk to each other. »), question en premier commentaire | ponctuel/agentic-curious.mp4 | https://www.instagram.com/reel/DgdQimeBEoa/ |
 | 6 déc. 2026 | Reel | Hockey Team Tracker (« 2-1, second period. »), question en premier commentaire | ponctuel/hockey-tracker.mp4 | https://www.instagram.com/reel/DgncyF8CVrC/ |
 | 9 déc. 2026 | Reel | Miss Chiang (« My watch just judged me. Out loud. »), question en premier commentaire | ponctuel/miss-chiang.mp4 | https://www.instagram.com/reel/DgvSAhdvcr6/ |
+| 14 déc. 2026 | Reel | Flower & Dragon, publié par Pablo depuis l'appli (18 h 37, son de Pablo) ; premier commentaire ajouté par Claude le 15 déc. | ponctuel/muet/flower-dragon.mp4 | https://www.instagram.com/reel/Dg8pluyhGdg/ |
 
 ## Programmé
 Calendrier tenu par Claude Code depuis le 25 nov. 2026.
