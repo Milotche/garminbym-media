@@ -10,6 +10,8 @@ Format : date, heure HE prévue, type, cadran. Claude (chat) ne publie aucun ree
 
 | Date | Heure HE | Type | Cadran |
 |---|---|---|---|
+| 18 déc. 2026 | 19 h | Reel muet, publié par Pablo depuis l'appli avec son son (alerte 18 h 30) | Hamster Engine |
+| 19 déc. 2026 | 19 h | Reel muet, publié par Pablo depuis l'appli avec son son (alerte 18 h 30) | CAT CEO: World Domination |
 | 13 déc. 2026 | 10 h 57 (fait) | Reel Instagram, publié par Pablo depuis l'appli avec la légende « Where's Santa right now? » ; premier commentaire ajouté par Claude (chat) : https://www.instagram.com/reel/Dg5QNAGBTeT/ | Santa 365 (1.2) |
 | 2026-12-10 | 12 h 19 (fait) | TikTok (Pablo, son tendance) | Miss Chiang « Your Adorable Companion » |
 | 30 nov. 2026 | 12 h | Reel, publié par Pablo depuis l'appli | Tech Cockpit PRO |
