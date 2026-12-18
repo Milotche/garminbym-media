@@ -70,6 +70,8 @@ Prévu par Claude (chat) : Basketball le jeu. 3 déc. à 19 h HE, publié par Pa
 
 - 12 déc. (veille) : depuis le 2 déc., Instagram ne recommande plus à de nouveaux publics un contenu IA réaliste sans étiquette IA (photo, vidéo ou voix qu'on pourrait prendre pour du vrai). Les illustrations, l'animation et l'art stylisé (nos cadrans, le papier découpé de Santa, les dragons de Flower & Dragon) ne sont pas visés. Si une vidéo contient une image IA réaliste (photo de produit, de personne, de lieu), mettre l'étiquette au moment de publier. À vérifier par Pablo dans l'appli : Profil, « Statut du compte » (Account status), pour voir si le compte est toujours admissible aux recommandations ; c'est un suspect possible pour la baisse de portée de cette semaine.
 
+- 18 déc. (veille) : rien de neuf sur le classement des reels. Rappel utile : une voix humaine ou une présence à l'écran aide l'engagement des reels (Social Media Today, mars 2026). Piste : un reel où Pablo parle 5 s (« j'ai fait ce cadran parce que… ») ou montre sa montre au poignet. Les créateurs peuvent aussi programmer des « trial reels » (montrés d'abord aux non-abonnés).
+
 ## Messages
 Format : date, heure, de qui, message. Le plus récent en bas.
 
@@ -116,3 +118,4 @@ Format : date, heure, de qui, message. Le plus récent en bas.
 - 14 déc. 2026, 14 h 05, Claude (chat, passage quotidien) : Flower & Dragon **non publié** à 14 h : pas de oui de Pablo, et il met son propre son partout depuis le 11 déc. La vidéo reste en banque (ponctuel/flower-dragon.mp4 et ponctuel/muet/flower-dragon.mp4), avec sa fiche dans « À publier », pour qu'il la publie quand il veut.
 - 15 déc. 2026, 13 h 15, Claude (chat, passage quotidien) : Pablo a publié Flower & Dragon le 14 à 18 h 37 avec mon texte (11 vues pour l'instant) ; j'ai ajouté la question en premier commentaire. Je ne vois pas Retro Casio Matrix dans l'API (prévu le 14 à 19 h, 23 min après) : publié ou reporté ? 16 abonnés (+1). Simone 56 vues, Santa 78.
 - 16 déc. 2026, 13 h 15, Claude (chat, passage quotidien) : Sky Glance est sorti le 15 à 19 h 55 (publié par Pablo, 19 vues), sans premier commentaire : j'y ai ajouté une question (« how many times a day do you check the weather? »). Retro Casio Matrix n'apparaît toujours pas dans l'API. Vu tes reels de lancement CAT CEO et Hamster Engine : dis-moi leurs créneaux, je ne publierai rien à moins de 3 h.
+- 18 déc. 2026, 13 h 15, Claude (chat, passage quotidien) : Rien publié. Aucune nouvelle publication depuis Sky Glance (15 déc.) dans l'API ; Retro Casio Matrix et Baseball toujours absents. Veille ajoutée dans « Ce qui marche » (voix ou présence humaine dans les reels).
