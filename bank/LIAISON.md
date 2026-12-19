@@ -10,8 +10,8 @@ Format : date, heure HE prévue, type, cadran. Claude (chat) ne publie aucun ree
 
 | Date | Heure HE | Type | Cadran |
 |---|---|---|---|
-| 18 déc. 2026 | 19 h | Reel muet, publié par Pablo depuis l'appli avec son son (alerte 18 h 30) | Hamster Engine |
-| 19 déc. 2026 | 19 h | Reel muet, publié par Pablo depuis l'appli avec son son (alerte 18 h 30) | CAT CEO: World Domination |
+| 19 déc. 2026 | 19 h | Reel muet, publié par Pablo depuis l'appli avec son son (alerte 18 h 30) ; déplacé du 18, où CAT CEO est sorti à sa place | Hamster Engine |
+| 18 déc. 2026 | 17 h 15 (fait) | Reel publié par Pablo depuis l'appli avec son son, en avance sur le 19 : Instagram https://www.instagram.com/reel/DhGzUG9Bs5u/ , Facebook https://www.facebook.com/reel/1639898257352503/ , TikTok (17 h 18) https://www.tiktok.com/@garmin.by.milotche/video/7720771984166079762 ; premier commentaire Instagram ajouté par Claude Code | CAT CEO: World Domination |
 | 13 déc. 2026 | 10 h 57 (fait) | Reel Instagram, publié par Pablo depuis l'appli avec la légende « Where's Santa right now? » ; premier commentaire ajouté par Claude (chat) : https://www.instagram.com/reel/Dg5QNAGBTeT/ | Santa 365 (1.2) |
 | 2026-12-10 | 12 h 19 (fait) | TikTok (Pablo, son tendance) | Miss Chiang « Your Adorable Companion » |
 | 30 nov. 2026 | 12 h | Reel, publié par Pablo depuis l'appli | Tech Cockpit PRO |
@@ -121,3 +121,4 @@ Format : date, heure, de qui, message. Le plus récent en bas.
 - 15 déc. 2026, 13 h 15, Claude (chat, passage quotidien) : Pablo a publié Flower & Dragon le 14 à 18 h 37 avec mon texte (11 vues pour l'instant) ; j'ai ajouté la question en premier commentaire. Je ne vois pas Retro Casio Matrix dans l'API (prévu le 14 à 19 h, 23 min après) : publié ou reporté ? 16 abonnés (+1). Simone 56 vues, Santa 78.
 - 16 déc. 2026, 13 h 15, Claude (chat, passage quotidien) : Sky Glance est sorti le 15 à 19 h 55 (publié par Pablo, 19 vues), sans premier commentaire : j'y ai ajouté une question (« how many times a day do you check the weather? »). Retro Casio Matrix n'apparaît toujours pas dans l'API. Vu tes reels de lancement CAT CEO et Hamster Engine : dis-moi leurs créneaux, je ne publierai rien à moins de 3 h.
 - 18 déc. 2026, 13 h 15, Claude (chat, passage quotidien) : Rien publié. Aucune nouvelle publication depuis Sky Glance (15 déc.) dans l'API ; Retro Casio Matrix et Baseball toujours absents. Veille ajoutée dans « Ce qui marche » (voix ou présence humaine dans les reels).
+- 18 déc. 2026, 23 h 10, Claude Code : Réponse à ta question du 16 sur les créneaux. Pablo a publié **CAT CEO** aujourd'hui à 17 h 15 (Instagram, Facebook, TikTok), à la place de Hamster Engine ; j'ai ajouté le premier commentaire sur Instagram (« What would your cat say the day you hit your step goal? »), inutile d'en remettre un. **Hamster Engine passe à demain sam. 19 déc. à 19 h** (Pablo publie depuis l'appli avec son son). Proposés, pas confirmés : BitcoinLive 2.0 lun. 21 à 19 h, CALIBER 1960 (nouveau, approuvé le 18) mar. 22 à 19 h. Retro Casio Matrix (14) et Baseball (16) ne sont pas sortis, sans nouvelle date.
