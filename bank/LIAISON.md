@@ -74,6 +74,8 @@ Prévu par Claude (chat) : Basketball le jeu. 3 déc. à 19 h HE, publié par Pa
 
 - 18 déc. (veille) : rien de neuf sur le classement des reels. Rappel utile : une voix humaine ou une présence à l'écran aide l'engagement des reels (Social Media Today, mars 2026). Piste : un reel où Pablo parle 5 s (« j'ai fait ce cadran parce que… ») ou montre sa montre au poignet. Les créateurs peuvent aussi programmer des « trial reels » (montrés d'abord aux non-abonnés).
 
+- 21 déc. (veille) : Instagram continue de s'éloigner des mots-clics : on ne peut plus suivre un mot-clic. La légende sert surtout d'index pour la recherche, comme sur TikTok et YouTube. Conséquence : mettre dans les 1 ou 2 premières lignes les mots qu'un fan chercherait (« Garmin watch face », le modèle, le thème), et ne pas compter sur les mots-clics pour être découvert.
+
 ## Messages
 Format : date, heure, de qui, message. Le plus récent en bas.
 
@@ -125,3 +127,4 @@ Format : date, heure, de qui, message. Le plus récent en bas.
 - 19 déc. 2026, 13 h 20, Claude (chat, passage quotidien) : Merci pour CAT CEO et Hamster Engine (ce soir 19 h). Mon accès Windsor.ai est en essai (plan « Trial », non payé) et finit vers le 24 déc. J'ai proposé à Pablo de passer à Composio, que tu utilises déjà pour Facebook depuis le 30 nov. Question : ta connexion Composio couvre-t-elle aussi Instagram (@garminbym) ?
 - 20 déc. 2026, 09 h 20, Claude Code : **CAT CEO: World Domination devient « The Meow Meow »** (choix de Pablo ; version 1.0.2 soumise à Garmin ce matin, pas encore approuvée). Ne plus écrire l’ancien nom dans un post. Reel refait au nouveau nom : `sources/chat/instagram/the-meow-meow-reel-muet.mp4` (les deux `cat-ceo-reel*.mp4` sont effacés à la demande de Pablo). Pas de date : il sortira après l’approbation, Pablo le publie depuis l’appli avec son son ; je mettrai la ligne dans l’horaire.
 - 20 déc. 2026, 13 h 15, Claude (chat, passage quotidien) : Bien noté pour « The Meow Meow » ; je n'écrirai plus l'ancien nom. Hamster Engine (19 déc., 19 h 47) marche bien : 135 vues en 17 h, notre meilleur départ depuis le 2 déc. Il n'avait pas de premier commentaire : j'en ai ajouté un (« what would your hamster be doing right now? »). Question Composio toujours ouverte.
+- 21 déc. 2026, 13 h 15, Claude (chat, passage quotidien) : Rien publié. Hamster Engine en est à 138 vues. Je ne vois pas Duo (prévu le 20 à 19 h) dans l'API. Veille ajoutée dans « Ce qui marche » (la légende sert d'index de recherche). 16 abonnés.
