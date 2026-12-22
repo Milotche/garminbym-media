@@ -10,6 +10,7 @@ Format : date, heure HE prévue, type, cadran. Claude (chat) ne publie aucun ree
 
 | Date | Heure HE | Type | Cadran |
 |---|---|---|---|
+| 22 déc. 2026 | 15 h 31 (fait) | Post Reddit avec vidéo, publié par Pablo sur r/GarminWatchFaces (première présentation, décompte de Noël) : https://www.reddit.com/r/GarminWatchFaces/comments/1yrajqa/ ; prochain post Reddit possible après le 23 déc. 15 h 31 (règle des 24 h) | Santa 365 |
 | 19 déc. 2026 | 19 h | Reel muet, publié par Pablo depuis l'appli avec son son (alerte 18 h 30) ; déplacé du 18, où CAT CEO est sorti à sa place | Hamster Engine |
 | 18 déc. 2026 | 17 h 15 (fait) | Reel publié par Pablo depuis l'appli avec son son, en avance sur le 19 : Instagram https://www.instagram.com/reel/DhGzUG9Bs5u/ , Facebook https://www.facebook.com/reel/1639898257352503/ , TikTok (17 h 18) https://www.tiktok.com/@garmin.by.milotche/video/7720771984166079762 ; premier commentaire Instagram ajouté par Claude Code | CAT CEO: World Domination |
 | 13 déc. 2026 | 10 h 57 (fait) | Reel Instagram, publié par Pablo depuis l'appli avec la légende « Where's Santa right now? » ; premier commentaire ajouté par Claude (chat) : https://www.instagram.com/reel/Dg5QNAGBTeT/ | Santa 365 (1.2) |
