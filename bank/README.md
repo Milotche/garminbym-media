@@ -80,7 +80,7 @@ In English, French, Spanish, German and Chinese. New on the Connect IQ Store, $2
 #garmin #garminwatchface #connectiq #jazz #watchfacedesign
 
 ### Ayiti — « January 1. Independence Day. Ayiti, on your wrist. »
-- Fichier : reels/ayiti.mp4
+- Fichier : ponctuel/muet/ayiti.mp4 (muet) ou ponctuel/ayiti.mp4 (avec musique), montage refait le 27 déc. ; remplace reels/ayiti.mp4, qui annonce deux styles au lieu de trois. Légende à jour : page « À publier ».
 - Prévu : ven. 1er janv. 2027 vers 10 h HE (fête de l'Indépendance d'Haïti). Rappel programmé. Demande de Pablo : sortir Ayiti lors d'une fête haïtienne.
 - Le titre du reel nomme le 1er janvier : ne pas le publier un autre jour sans refaire la première scène.
 - Statut : montré à Pablo le 24 nov.; kreyòl (« Bòn fèt Endepandans! ») à valider par lui.
