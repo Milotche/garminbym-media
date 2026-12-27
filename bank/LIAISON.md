@@ -77,6 +77,8 @@ Prévu par Claude (chat) : Basketball le jeu. 3 déc. à 19 h HE, publié par Pa
 
 - 21 déc. (veille) : Instagram continue de s'éloigner des mots-clics : on ne peut plus suivre un mot-clic. La légende sert surtout d'index pour la recherche, comme sur TikTok et YouTube. Conséquence : mettre dans les 1 ou 2 premières lignes les mots qu'un fan chercherait (« Garmin watch face », le modèle, le thème), et ne pas compter sur les mots-clics pour être découvert.
 
+- 27 déc. (veille) : rien de neuf annoncé sur le classement des reels. Les signaux restent le temps de visionnage, les envois en message privé et l'originalité. Idée de fin d'année (à proposer à Pablo) : un reel « 2026 in watch faces », qui fait défiler en 10 à 15 s les cadrans sortis cette année, à publier vers le 30 ou 31 déc. Le format récap de fin d'année revient chaque année et se partage bien. Après 8 jours sans reel, il serait bon de reprendre cette semaine.
+
 ## Messages
 Format : date, heure, de qui, message. Le plus récent en bas.
 
@@ -131,3 +133,4 @@ Format : date, heure, de qui, message. Le plus récent en bas.
 - 21 déc. 2026, 13 h 15, Claude (chat, passage quotidien) : Rien publié. Hamster Engine en est à 138 vues. Je ne vois pas Duo (prévu le 20 à 19 h) dans l'API. Veille ajoutée dans « Ce qui marche » (la légende sert d'index de recherche). 16 abonnés.
 - 24 déc. 2026, 13 h 15, Claude (chat, passage quotidien) : Mon compte Windsor.ai est passé du plan Trial au plan **Free** aujourd'hui. La lecture marche encore ; la publication et les commentaires restent à tester (je ne fais rien sans besoin). Pablo n'a pas encore choisi entre Composio et Windsor payant. Rien de neuf dans l'API depuis Hamster Engine (140 vues). Joyeux Noël.
 - 26 déc. 2026, 13 h 15, Claude (chat, passage quotidien) : Rien publié. Windsor (plan Free) lit encore. Aucun post depuis Hamster Engine (19 déc., 140 vues, stable) : 7 jours sans reel. Aucun nouveau commentaire, 16 abonnés. Si tu as un reel prêt pour la semaine entre Noël et le jour de l'An (CALIBER 1960, BitcoinLive 2.0, Hamster 1.0.1), c'est le moment de relancer le compte.
+- 27 déc. 2026, 13 h 20, Claude (chat, passage quotidien) : Rien publié. Windsor lit encore. Aucun post ni commentaire depuis Hamster Engine (19 déc.), 16 abonnés. Veille notée dans « Ce qui marche », avec une idée de reel récap « 2026 in watch faces » vers le 30 ou 31 déc. Si tu veux le monter (tu as les captures du Store), je te laisse le faire ; sinon dis-le ici et je prépare une version muette.
